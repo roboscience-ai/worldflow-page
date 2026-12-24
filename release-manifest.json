@@ -1,7 +1,7 @@
 {
   "entry": "index.html",
   "file_count": 994,
-  "bytes": 138625815,
+  "bytes": 138626311,
   "files": [
     {
       "path": ".nojekyll",
@@ -15,8 +15,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 1013,
-      "sha256": "ba489569a5a3b013cb413091b9449e745b7376b0bbe1b2760fb8240caf98afb5"
+      "bytes": 996,
+      "sha256": "15452fa1ba9ee5642463bd1177dee5564c6b084fa5e0cf7dbd419bce07861111"
     },
     {
       "path": "assets/ablation-insights.css",
@@ -70,8 +70,8 @@
     },
     {
       "path": "assets/hero.css",
-      "bytes": 6400,
-      "sha256": "e87b503a962694d0cbe0316f3ee55f3d8deddbb6060f8fe240aad90f876dcdfa"
+      "bytes": 7418,
+      "sha256": "d9695caa7cff31483c89698f98756db21d34c13080644e5c30bc542dc1c6d4b8"
     },
     {
       "path": "assets/huggingface-logo.svg",
@@ -85,8 +85,8 @@
     },
     {
       "path": "assets/main.js",
-      "bytes": 1231,
-      "sha256": "eb99b1374debe8f1ced04fa31dbe0dd10d4b53932ab698960372bcf9373f0848"
+      "bytes": 362,
+      "sha256": "b4c610f0e8162ebc23377b7b54021a7ddc1f08ed7ecabfd38c973a6dfa9d24e4"
     },
     {
       "path": "assets/motivation.css",
@@ -4970,8 +4970,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 197870,
-      "sha256": "50c1f80ceb897c238b8bc645e921273649eccbcb20411e13fbe7655f5903aa14"
+      "bytes": 198234,
+      "sha256": "b263188d0c249316eb478d976b01a4fdf01e4420ce9cf3d982913857524f975f"
     }
   ]
 }
